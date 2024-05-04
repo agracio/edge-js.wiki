@@ -1,1 +1,1 @@
-Welcome to the edge-js wiki!
+[Release Notes](https://github.com/agracio/edge-js/wiki/Release-Notes)
